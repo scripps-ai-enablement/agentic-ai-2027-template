@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# the released course materials: a copy the setup-class skill keeps up to date
+course/
+
+# key papers as PDFs (from class 2) stay out of git
+literature/papers/
+
+# raw data (from class 4) never enters git; data/README.md says where it came from
+data/raw/
+
+# secrets (from class 8) never enter git
+.env

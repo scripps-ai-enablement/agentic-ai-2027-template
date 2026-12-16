@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone --depth 1 https://github.com/scripps-ai-enablement/agentic-ai-2027.git course)",
+      "Bash(git -C course pull --ff-only)",
+      "Bash(git -C course reset --hard origin/main)",
+      "Bash(bash .claude/skills/setup-class/copy-scaffold.sh:*)"
+    ]
+  }
+}

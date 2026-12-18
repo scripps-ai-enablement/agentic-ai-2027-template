@@ -13,6 +13,7 @@ of this repository's history) and any file the class gives me to fill in.
 
 | Folder | What is in it |
 |---|---|
+| `dinner/` | Class 1: a kitchen described for an agent, its pantry, and a shopping-list skill, made my own. Not part of the project; here to show what a few lines of context change |
 | `literature/` | What is known: first answers, the disease overview, background section, evidence from papers |
 | `data/` | The data I used and where it came from |
 | `analysis/` | Code, results and a provenance record for each analysis |
